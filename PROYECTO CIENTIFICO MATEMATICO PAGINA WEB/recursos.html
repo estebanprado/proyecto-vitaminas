@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Recursos sobre Vitaminas</title>
+  <link rel="icon" type="image/png" href="icono.png">
+  <style>
+    :root { --bg: #01257D; --text: #e5e7eb; --muted: #BEC5CF; --brand: #4B7D3C; --ring: rgba(56,189,248,0.5); }
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body { font-family: system-ui, sans-serif; color: var(--text); background: linear-gradient(to right, #01627D, #1C017D); line-height: 1.5; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+    header { background: rgba(0,0,0,0.4); border-bottom: 1px solid rgba(255,255,255,0.2); position: sticky; top: 0; }
+    .brand { color: var(--brand); font-weight: 700; font-size: 1.2rem; }
+    nav ul { display:flex; list-style:none; gap:10px; margin-top:10px; }
+    nav a { color: var(--text); text-decoration: none; padding: 6px 12px; border-radius: 6px; background: rgba(255,255,255,0.1); }
+    nav a:hover { color: var(--brand); }
+    .hero { padding: 40px 0; }
+    .hero h1 { color: var(--brand); margin-bottom: 10px; }
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+    .tile { background: rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; text-decoration: none; color: var(--text); }
+    .tile h3 { margin:0 0 6px; color: var(--brand); }
+    .tile p { margin:0; color: var(--muted); }
+    footer { margin-top: 40px; padding: 20px; border-top: 1px solid rgba(255,255,255,0.2); text-align: center; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">Proyecto: Vitaminas, ARN y ADN</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="concepto.html">Concepto</a></li>
+          <li><a href="tipos.html">Tipos</a></li>
+          <li><a href="importancia.html">Importancia</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Recursos Académicos</h1>
+      <p>
+        Para profundizar en el estudio de las vitaminas y su importancia en la salud humana,
+        se recomienda consultar fuentes científicas y académicas de acceso confiable.
+      </p>
+    </section>
+
+    <section class="grid">
+      <a class="tile" href="https://www.who.int/es/news-room/fact-sheets/detail/vitamins-and-minerals" target="_blank">
+        <h3>Organización Mundial de la Salud (OMS)</h3>
+        <p>Ficha informativa sobre vitaminas y minerales, sus funciones y deficiencias más comunes.</p>
+      </a>
+      <a class="tile" href="https://medlineplus.gov/spanish/vitamins.html" target="_blank">
+        <h3>MedlinePlus</h3>
+        <p>Portal de información médica de la Biblioteca Nacional de Medicina de EE. UU., con explicaciones claras y actualizadas.</p>
+      </a>
+      <a class="tile" href="https://www.fao.org/home/es/" target="_blank">
+        <h3>FAO</h3>
+        <p>Organización de las Naciones Unidas para la Alimentación y la Agricultura, con informes sobre nutrición y seguridad alimentaria.</p>
+      </a>
+      <a class="tile" href="https://scholar.google.com/" target="_blank">
+        <h3>Google Académico</h3>
+        <p>Búsqueda de artículos científicos sobre vitaminas, metabolismo y salud pública.</p>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Equipo del Proyecto.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

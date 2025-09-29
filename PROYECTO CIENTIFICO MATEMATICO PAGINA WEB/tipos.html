@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tipos de Vitaminas</title>
+  <link rel="icon" type="image/png" href="icono.png">
+  <style>
+    :root { --bg: #01257D; --text: #e5e7eb; --muted: #BEC5CF; --brand: #4B7D3C; --ring: rgba(56,189,248,0.5); }
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body { font-family: system-ui, sans-serif; color: var(--text); background: linear-gradient(to right, #01627D, #1C017D); line-height: 1.5; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+    header { background: rgba(0,0,0,0.4); border-bottom: 1px solid rgba(255,255,255,0.2); position: sticky; top: 0; }
+    .brand { color: var(--brand); font-weight: 700; font-size: 1.2rem; }
+    nav ul { display:flex; list-style:none; gap:10px; margin-top:10px; }
+    nav a { color: var(--text); text-decoration: none; padding: 6px 12px; border-radius: 6px; background: rgba(255,255,255,0.1); }
+    nav a:hover { color: var(--brand); }
+    .hero { padding: 40px 0; }
+    .hero h1 { color: var(--brand); margin-bottom: 10px; }
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+    .tile { background: rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; text-decoration: none; color: var(--text); }
+    .tile h3 { margin:0 0 6px; color: var(--brand); }
+    .tile p { margin:0; color: var(--muted); }
+    footer { margin-top: 40px; padding: 20px; border-top: 1px solid rgba(255,255,255,0.2); text-align: center; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">Proyecto: Vitaminas, ARN y ADN</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="concepto.html">Concepto</a></li>
+          <li><a href="tipos.html">Tipos</a></li>
+          <li><a href="importancia.html">Importancia</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Clasificación de las Vitaminas</h1>
+      <p>
+        La clasificación de las vitaminas se basa en su solubilidad, lo cual influye en su almacenamiento,
+        función biológica y riesgo de deficiencia o toxicidad. Existen dos grandes grupos: hidrosolubles y liposolubles.
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="tile">
+        <h3>Vitaminas Hidrosolubles</h3>
+        <p>
+          Son aquellas que se disuelven en agua y no se almacenan en grandes cantidades en el organismo.
+          Incluyen el <b>complejo B</b> (B1, B2, B3, B5, B6, B7, B9, B12) y la <b>vitamina C</b>.
+          Participan en procesos de producción de energía, metabolismo de nutrientes y síntesis de glóbulos rojos.
+          Su deficiencia se manifiesta de forma rápida, por lo que requieren ingesta constante.
+        </p>
+      </div>
+      <div class="tile">
+        <h3>Vitaminas Liposolubles</h3>
+        <p>
+          Se disuelven en grasas y se almacenan en el hígado y el tejido adiposo. Incluyen las vitaminas
+          <b>A, D, E y K</b>. Están relacionadas con la visión, la coagulación sanguínea, la mineralización ósea y la
+          protección antioxidante. Debido a su almacenamiento, un consumo excesivo puede producir toxicidad.
+        </p>
+      </div>
+      <img src=file:///C:/Users/a01393/Downloads/PROYECTO%20CIENTIFICO%20MATEMATICO%20PAGINA%20WEB/adek.jfif alt="Descripcion de la imagen" width="350" height="300">
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Equipo del Proyecto.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Proyecto: Vitaminas</title>
+  <link rel="icon" type="image/png" href="icono.png">
+
+  <style>
+    :root {
+      --bg: #01257D;	
+      --text: #e5e7eb;
+      --muted: #BEC5CF;
+      --brand: #4B7D3C;
+      --ring: rgba(56,189,248,0.5);
+    }
+
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body {
+      font-family: system-ui, sans-serif;
+      color: var(--text);
+      background: linear-gradient(to right, #01627D, #1C017D);
+      line-height: 1.5;
+    }
+
+    .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+
+    header {
+      background: rgba(0,0,0,0.4);
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+      position: sticky;
+      top: 0;
+    }
+
+    .brand {
+      color: var(--brand);
+      font-weight: 700;
+      font-size: 1.2rem;
+    }
+
+    nav ul {
+      display:flex; list-style:none; gap:10px; margin-top:10px;
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      background: rgba(255,255,255,0.1);
+    }
+
+    nav a:hover { color: var(--brand); }
+
+    .hero { padding: 40px 0; }
+    .hero h1 { color: var(--brand); margin-bottom: 10px; }
+
+    .grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+
+    .tile {
+      background: rgba(255,255,255,0.1);
+      padding: 15px;
+      border-radius: 10px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .tile h3 { margin:0 0 6px; color: var(--brand); }
+    .tile p { margin:0; color: var(--muted); }
+
+    footer {
+      margin-top: 40px;
+      padding: 20px;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      text-align: center;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">Proyecto: Vitaminas</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="concepto.html">Concepto</a></li>
+          <li><a href="tipos.html">Tipos</a></li>
+          <li><a href="importancia.html">Importancia</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Bienvenidos al portal del proyecto</h1>
+      <p>Este sitio organiza información sobre Vitaminas</p>
+    </section>
+   
+	</section>
+    <section id="indice">
+      <h2>Índice de páginas</h2>
+      <div class="grid">
+        <a class="tile" href="concepto.html"><h3>Concepto</h3><p>¿Que son las vitaminas?</p></a>
+        <a class="tile" href="tipos.html"><h3>Tipos</h3><p>Clasificacion y funciones de las vitaminas.</p></a>
+        <a class="tile" href="importancia.html"><h3>Importancia</h3><p>Relevancia dentro de nuestro cuerpo y salud</p></a>
+        <a class="tile" href="recursos.html"><h3>Recursos</h3><p>Materiales de consulta.</p></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Equipo del Proyecto.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

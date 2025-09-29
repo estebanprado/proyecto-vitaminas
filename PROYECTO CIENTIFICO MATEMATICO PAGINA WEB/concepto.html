@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Concepto de Vitaminas</title>
+  <link rel="icon" type="image/png" href="icono.png">
+  <style>
+    :root { --bg: #01257D; --text: #e5e7eb; --muted: #BEC5CF; --brand: #4B7D3C; --ring: rgba(56,189,248,0.5); }
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body { font-family: system-ui, sans-serif; color: var(--text); background: linear-gradient(to right, #01627D, #1C017D); line-height: 1.5; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+    header { background: rgba(0,0,0,0.4); border-bottom: 1px solid rgba(255,255,255,0.2); position: sticky; top: 0; }
+    .brand { color: var(--brand); font-weight: 700; font-size: 1.2rem; }
+    nav ul { display:flex; list-style:none; gap:10px; margin-top:10px; }
+    nav a { color: var(--text); text-decoration: none; padding: 6px 12px; border-radius: 6px; background: rgba(255,255,255,0.1); }
+    nav a:hover { color: var(--brand); }
+    .hero { padding: 40px 0; }
+    .hero h1 { color: var(--brand); margin-bottom: 10px; }
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+    .tile { background: rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; text-decoration: none; color: var(--text); }
+    .tile h3 { margin:0 0 6px; color: var(--brand); }
+    .tile p { margin:0; color: var(--muted); }
+    footer { margin-top: 40px; padding: 20px; border-top: 1px solid rgba(255,255,255,0.2); text-align: center; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">Proyecto: Vitaminas, ARN y ADN</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="concepto.html">Concepto</a></li>
+          <li><a href="tipos.html">Tipos</a></li>
+          <li><a href="importancia.html">Importancia</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Concepto de Vitaminas</h1>
+      <p>
+        Las vitaminas son compuestos orgánicos esenciales para el ser humano, clasificados como micronutrientes
+        debido a que se requieren en cantidades reducidas pero son indispensables para la vida. A diferencia de los
+        macronutrientes —carbohidratos, lípidos y proteínas— no aportan energía directamente, sino que participan en
+        procesos metabólicos como coenzimas y reguladores fisiológicos.
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="tile">
+        <h3>Micronutrientes esenciales</h3>
+        <p>Su función principal es facilitar reacciones bioquímicas fundamentales como la producción de energía y la síntesis de biomoléculas.</p>
+      </div>
+      <div class="tile">
+        <h3>Origen dietético</h3>
+        <p>El organismo humano no sintetiza la mayoría de las vitaminas en cantidades adecuadas, por lo que deben obtenerse de la dieta o de suplementos nutricionales.</p>
+      </div>
+      <div class="tile">
+        <h3>Deficiencia y exceso</h3>
+        <p>La falta de vitaminas provoca enfermedades carenciales como el escorbuto o el raquitismo; el exceso, en cambio, puede derivar en hipervitaminosis con efectos tóxicos.</p>
+      </div>
+    </section>
+  </main>
+  	<center>
+		<img src=file:///C:/Users/a01393/Downloads/PROYECTO%20CIENTIFICO%20MATEMATICO%20PAGINA%20WEB/vitaminas.webp alt="Descripcion de la imagen" width="200" height="200">
+</center>
+  <footer>
+    © <span id="year"></span> Equipo del Proyecto.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
